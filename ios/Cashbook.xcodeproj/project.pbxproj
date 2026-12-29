@@ -1,0 +1,220 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA1000010000000000000001 /* CashbookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000010000000000000001 /* CashbookApp.swift */; };
+		AA1000020000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000020000000000000002 /* ContentView.swift */; };
+		AA1000030000000000000003 /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = AA2000030000000000000003 /* index.html */; };
+		AA1000040000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA2000040000000000000004 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA2000010000000000000001 /* CashbookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CashbookApp.swift; sourceTree = "<group>"; };
+		AA2000020000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA2000030000000000000003 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = Resources/index.html; sourceTree = "<group>"; };
+		AA2000040000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA2000050000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA2000060000000000000006 /* Cashbook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cashbook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA3000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA4000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				AA4000020000000000000002 /* Cashbook */,
+				AA4000030000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA4000020000000000000002 /* Cashbook */ = {
+			isa = PBXGroup;
+			children = (
+				AA2000010000000000000001 /* CashbookApp.swift */,
+				AA2000020000000000000002 /* ContentView.swift */,
+				AA2000030000000000000003 /* index.html */,
+				AA2000040000000000000004 /* Assets.xcassets */,
+				AA2000050000000000000005 /* Info.plist */,
+			);
+			path = Cashbook;
+			sourceTree = "<group>";
+		};
+		AA4000030000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA2000060000000000000006 /* Cashbook.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA5000010000000000000001 /* Cashbook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA6000010000000000000001 /* Build configuration list for PBXNativeTarget "Cashbook" */;
+			buildPhases = (
+				AA3000020000000000000002 /* Sources */,
+				AA3000010000000000000001 /* Frameworks */,
+				AA3000030000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Cashbook;
+			productName = Cashbook;
+			productReference = AA2000060000000000000006 /* Cashbook.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA7000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA5000010000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AA6000020000000000000002 /* Build configuration list for PBXProject "Cashbook" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA4000010000000000000001;
+			productRefGroup = AA4000030000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA5000010000000000000001 /* Cashbook */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA3000030000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000030000000000000003 /* index.html in Resources */,
+				AA1000040000000000000004 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA3000020000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000010000000000000001 /* CashbookApp.swift in Sources */,
+				AA1000020000000000000002 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA8000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA8000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AA8000030000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Cashbook/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.christeen.cashbook;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA8000040000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Cashbook/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.christeen.cashbook;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA6000020000000000000002 /* Build configuration list for PBXProject "Cashbook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA8000010000000000000001 /* Debug */,
+				AA8000020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA6000010000000000000001 /* Build configuration list for PBXNativeTarget "Cashbook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA8000030000000000000003 /* Debug */,
+				AA8000040000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA7000010000000000000001 /* Project object */;
+}
