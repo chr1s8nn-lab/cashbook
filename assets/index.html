@@ -435,8 +435,6 @@ function renderHome(){
     recent.forEach(function(t){ html+=txnRow(t); });
     html+='</div>';
   }
-  html+='<div class="card"><div class="btnrow"><button class="secondary" onclick="openTutorial(0)">How to use</button>'+
-    '<button class="secondary" onclick="showTab(\'reports\')">Backup and export</button></div></div>';
   el("tabHome").innerHTML=html;
 }
 function accountRow(a){
