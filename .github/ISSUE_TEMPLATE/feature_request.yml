@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an idea for Cashbook
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should Cashbook do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: How would this help your daily money tracking?

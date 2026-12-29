@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a problem in Cashbook
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Describe the problem clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps, one per line.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Cashbook version
+      placeholder: "App 1.7"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: "Nothing Phone, Android 14"
