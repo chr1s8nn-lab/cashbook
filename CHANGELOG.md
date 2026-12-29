@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8
+
+- Removed How to use and Backup and export buttons from the opening page.
+  Backup and export remain available inside Reports.
+
 ## 1.7
 
 - Fixed the app icon showing as a black dot on some phones. The icon now
