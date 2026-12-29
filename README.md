@@ -81,6 +81,10 @@ Cashbook needs Android 8.0 or above. It asks for no permissions. When you
 update to a newer version, install it over the old app without uninstalling,
 so your data stays.
 
+## Database design
+
+See [Database design](docs/database.md) for the schema diagram, tables and balance rules. Full SQL definitions are in [tables.sql](docs/tables.sql).
+
 ## Privacy
 
 Cashbook is fully offline. There is no account, no server, no tracking and no
