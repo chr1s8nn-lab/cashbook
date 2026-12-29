@@ -4,6 +4,10 @@
 
 - Removed How to use and Backup and export buttons from the opening page.
   Backup and export remain available inside Reports.
+- Added iPhone support source: a SwiftUI Xcode project in `ios/` with the
+  same interface bundled in, and an installable web version in `web/` for
+  Add to Home Screen. No IPA is included, Apple signing needs Xcode on a Mac
+  with an Apple Developer account.
 
 ## 1.7
 

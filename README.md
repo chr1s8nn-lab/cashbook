@@ -6,18 +6,18 @@
 
 <p align="center">
   Your money, clear and simple.<br>
-  A free personal finance Android app that works fully offline.
+  A free personal finance app for Android and iPhone that works fully offline.
 </p>
 
 <p align="center">
-  <img alt="Version 1.7" src="https://img.shields.io/badge/version-1.7-blue">
+  <img alt="Version 1.8" src="https://img.shields.io/badge/version-1.8-blue">
   <img alt="Android 8.0 and above" src="https://img.shields.io/badge/Android-8.0%2B-green">
   <img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-lightgrey">
   <img alt="Offline" src="https://img.shields.io/badge/offline-yes-blue">
 </p>
 
 <p align="center">
-  <a href="https://github.com/chr1s8nn-lab/cashbook/releases/download/v1.7/Cashbook.apk"><b>Download Cashbook 1.7 APK</b></a>
+  <a href="https://github.com/chr1s8nn-lab/cashbook/releases/download/v1.8/Cashbook.apk"><b>Download Cashbook 1.8 APK for Android</b></a>
   ·
   <a href="https://github.com/chr1s8nn-lab/cashbook/releases">All releases</a>
 </p>
@@ -51,7 +51,7 @@ works fully offline, needs no account, and your data stays on your phone.
   you and move the due date forward.
 - Reports with a month selector, income, expenses, savings, saving rate,
   category spending, account balances and a net worth history chart.
-- Backup export as JSON and transactions export as CSV through the Android
+- Backup export as JSON and transactions export as CSV through the phone
   share sheet, plus backup import by pasting text.
 - A short opening tutorial with optional country and currency choice. You can
   skip it and open it again later.
@@ -68,7 +68,7 @@ Accounts lists everything you own and owe, Add records income, expenses and
 transfers, Plan holds budgets, goals and bills, and Reports summarises each
 month.
 
-## Install
+## Install on Android
 
 1. Download `Cashbook.apk` from the
    [latest release](https://github.com/chr1s8nn-lab/cashbook/releases).
@@ -80,6 +80,31 @@ month.
 Cashbook needs Android 8.0 or above. It asks for no permissions. When you
 update to a newer version, install it over the old app without uninstalling,
 so your data stays.
+
+## Apple iPhone and iPad
+
+An iPhone cannot install an APK, that is the Android package format. Apple
+uses IPA packages, which can only be built and signed with Xcode on a Mac
+using an Apple Developer account, so there is no IPA download here.
+
+Two honest ways to use Cashbook on an iPhone:
+
+1. **Add to Home Screen, no Mac needed.** The web version in the
+   [`web`](web) folder is an installable web app. Open it in Safari from an
+   HTTPS address, tap Share, then Add to Home Screen. It opens full screen
+   with the Cashbook icon, works offline after the first load, and saves data
+   on that phone. See [web/README.md](web/README.md).
+2. **Build the native app with Xcode.** The complete iOS project source is in
+   the [`ios`](ios) folder, SwiftUI with the same Cashbook interface bundled
+   in, bundle id `com.christeen.cashbook`, version 1.8, fully offline with
+   data in the app container. Open `ios/Cashbook.xcodeproj` on a Mac, choose
+   your Apple ID team in Signing and Capabilities, and run it on your iPhone.
+   A free Apple ID installs on your own phone with reinstall about every
+   7 days. TestFlight or the App Store needs a paid Apple Developer account.
+   See [ios/README.md](ios/README.md).
+
+The Android app, the iPhone app and the web version each keep their own data.
+Use backup export and import in Reports to move data between them.
 
 ## Database design
 
@@ -107,6 +132,10 @@ The build script compiles the Java source and the web interface in
 `assets/index.html`, then signs the APK. On first run it creates a local
 signing key for you. Keep that key safe and never commit it. The finished
 file is `Cashbook.apk` in this folder.
+
+For iPhone, open `ios/Cashbook.xcodeproj` in Xcode on a Mac. See
+[ios/README.md](ios/README.md). The web version in `web/` needs only static
+HTTPS hosting.
 
 Run the tests with Node:
 
